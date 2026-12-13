@@ -1,0 +1,21 @@
+DocuMind Sample Company Policy Document
+
+1. Working Hours and Hybrid Policy
+Standard working hours are Monday through Friday, 9:00 AM to 6:00 PM IST.
+Employees in engineering and analytics teams follow a hybrid schedule with
+three in-office days per week (Tuesday, Wednesday, and Thursday).
+
+2. Annual Leave and Holidays
+Full-time employees receive 20 days of paid annual leave per calendar year
+plus 10 designated public holidays. Unused annual leave up to 5 days may be
+carried forward into the next year.
+
+3. IT Security Guidelines
+All company laptops must have full-disk encryption enabled.
+Employees must never store API keys, passwords, or confidential customer data
+in public repositories or unencrypted text files. Use environment variables
+(.env) for local development secrets.
+
+4. Internship Onboarding Support
+AI engineering interns are assigned a senior mentor during week one and
+complete a final architecture demonstration at the end of the internship.

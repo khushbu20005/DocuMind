@@ -1,0 +1,5 @@
+EmployeeID,Name,Department,Role,Location,PrimarySkill
+E101,Aarav Sharma,AI Engineering,AI Intern,Noida,Python and RAG
+E102,Priya Nair,Data Science,Senior AI Engineer,Bengaluru,Vector Search and LLMs
+E103,Rohan Verma,Platform Engineering,Cloud Architect,Pune,API Gateways
+E104,Sneha Kulkarni,AI Engineering,ML Engineer,Hyderabad,Document Processing
